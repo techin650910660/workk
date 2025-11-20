@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>บริษัทตัวอย่าง</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      color: #333;
+    }
+    header {
+      background: #ffffffcc;
+      backdrop-filter: blur(8px);
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    header nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+    .hero {
+      height: 90vh;
+      background: url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      padding: 0 60px;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 48px;
+      width: 50%;
+    }
+    .content-section {
+      padding: 80px 60px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      padding: 25px;
+      border-radius: 16px;
+      background: #fafafa;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+    }
+    footer {
+      padding: 40px;
+      text-align: center;
+      background: #222;
+      color: #ccc;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LOGO</div>
+    <nav>
+      <a href="#">หน้าแรก</a>
+      <a href="#">สินค้า</a>
+      <a href="#">เกี่ยวกับเรา</a>
+      <a href="#">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>โซลูชันสำหรับธุรกิจ ที่พร้อมผลักดันคุณสู่ระดับโลก</h1>
+  </section>
+
+  <section class="content-section">
+    <h2>ผลิตภัณฑ์และบริการ</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>ผลิตภัณฑ์ A</h3>
+        <p>คำอธิบายสั้น ๆ ของผลิตภัณฑ์ A</p>
+      </div>
+      <div class="card">
+        <h3>ผลิตภัณฑ์ B</h3>
+        <p>คำอธิบายสั้น ๆ ของผลิตภัณฑ์ B</p>
+      </div>
+      <div class="card">
+        <h3>ผลิตภัณฑ์ C</h3>
+        <p>คำอธิบายสั้น ๆ ของผลิตภัณฑ์ C</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 บริษัทตัวอย่าง จำกัด
+  </footer>
+</body>
+</html>
